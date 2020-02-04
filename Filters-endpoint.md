@@ -4,4 +4,4 @@ The `.filters` suffix can be applied on `/Questionnaires.filters` or any specifi
 It takes the following **optional** parameter:
 * `questionnaire`, when applied to the root node, is equivalent to querying `/Questionnaires/<id>.filters`
 
-This will return all available question types from the given Questionnaire (or from all Questionnaires if none are specified) as a JSON object, where each node is an [lfs:Question](https://github.com/ccmbioinfo/lfs/wiki/lfs:Question-specifications).
+This will return all available question types from the given Questionnaire (or from all Questionnaires if none are specified) as a JSON object, where each node is an [lfs:Question](lfs%3AQuestion-specifications).

@@ -1,5 +1,5 @@
 # lfs:Question
-An lfs:Question object (obtained, e.g., with a [query](https://github.com/ccmbioinfo/lfs/wiki/Query-endpoint)) will contain the following properties
+An lfs:Question object (obtained, e.g., with a [query](Query-endpoint)) will contain the following properties
 * `text` a string containing the text of the question
 * `description` an optional string containing a longer explanation/description for the question.
 * `minAnswers` (default: `0`) the minimum number of answers that must be selected. 0 or negative values means no minimum. If a strictly positive number is set, then the question becomes mandatory.

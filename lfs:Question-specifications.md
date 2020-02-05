@@ -5,21 +5,21 @@ An lfs:Question object (obtained, e.g., with a [query](Query-endpoint)) will con
 * `minAnswers` (default: `0`) the minimum number of answers that must be selected. 0 or negative values means no minimum. If a strictly positive number is set, then the question becomes mandatory.
 * `maxAnswers` (default: `0`) the maximum number of answers that can be selected. 0 or negative values means no maximum.
 * `displayMode` (default: `input`) how answer options are displayed. This can be one of the following:
-* * `none`: the question is not displayed at all in the frontend
-* * `hidden`: the question is hidden, but it may be auto-filled by other means, such as javascript, data import, or dynamic computation
-* * `input`: a simple input field where the user can type an answer
-* * `textbox`: a large textbox for longer strings
-* * `list`: a list of options that the user can choose from
-* * `list+input`: a list of options, plus an "other" input where the user can add a non-standard answer
+  * `none`: the question is not displayed at all in the frontend
+  * `hidden`: the question is hidden, but it may be auto-filled by other means, such as javascript, data import, or dynamic computation
+  * `input`: a simple input field where the user can type an answer
+  * `textbox`: a large textbox for longer strings
+  * `list`: a list of options that the user can choose from
+  * `list+input`: a list of options, plus an "other" input where the user can add a non-standard answer
 
 This is not an exhaustive list, as support for new display modes may also be added in the future
 * `dataType` (default: `text`) the type of data being recorded. This can be one of the following:
-* * `text`: simple text, either from a list of predefined options, or free text entered by the user
-* * `long`, `double`, `decimal`: a number
-* * `date`: a date, with optional time
-* * `boolean`: a yes/no answer
-* * `vocabulary`: a term from a vocabulary
-* * `computed`: a derived value automatically computed based on a formula applied on other values in the questionaire 
+  * `text`: simple text, either from a list of predefined options, or free text entered by the user
+  * `long`, `double`, `decimal`: a number
+  * `date`: a date, with optional time
+  * `boolean`: a yes/no answer
+  * `vocabulary`: a term from a vocabulary
+  * `computed`: a derived value automatically computed based on a formula applied on other values in the questionaire 
 
 This is not an exhaustive list, as support for new display modes may also be added in the future.
 
@@ -50,7 +50,7 @@ A further note on `minAnswers` and `maxAnswers`: they define how many answers th
 * `vocabularyFilter`: For vocabulary answers, an extra filter to apply to the query, which can be used, for example, to restrict results to a specific sub-branch, or a specific type of terms. If defined, this must be a valid solr query that can be placed in the [fq](https://lucene.apache.org/solr/guide/6_6/common-query-parameters.html#CommonQueryParameters-Thefq_FilterQuery_Parameter) field.
 
 ### Other notes:
-* Answer options for the `list`  and `list+input` questions are given as objects of type `[lfs:AnswerOption]`.
+Answer options for the `list`  and `list+input` questions are given as objects of type `[lfs:AnswerOption]`.
 
 Since not all properties are mandatory, customizing a question requires defining only the properties of interest. 
 

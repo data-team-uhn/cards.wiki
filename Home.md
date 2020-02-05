@@ -1,5 +1,5 @@
 # API Endpoints
-* [General purpose](API-Docs)
+* [General purpose](Resource-endpoint)
 * [Query](Query-endpoint)
 * [Filters](Filters-endpoint)
 # Data types

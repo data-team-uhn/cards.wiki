@@ -56,7 +56,7 @@ Since not all properties are mandatory, customizing a question requires defining
 
 Note that the node type does not prevent adding other properties not defined above, so for a custom question type needing other customization options it is enough to simply add new properties.
 
-### lfs:AnswerOption properties
+# lfs:AnswerOption properties
 * `label` The optional text of this option displayed to the user. This is not the value that gets stored when it is selected for an answer, the "value" property is. If the label is missing, the "value" is used instead.
 * `help` An optional longer explanation for the answer option. If present, a help icon will be displayed next to the label, and hovering/clicking it will display this help text.
 * `value` The mandatory value to store internally when this option is selected. Separating the label from the stored value allows relabeling options without having to update all existing answers.

@@ -31,15 +31,26 @@ A further note on `minAnswers` and `maxAnswers`: they define how many answers th
 * (N, 0), where N > 1, makes this a list of checkboxes, and at least N must be checked.
 * (N, M), where 1 < N <= M, makes this a list of checkboxes, and between N and M must be checked.
 
-### Question-type specific properties
+## Question-type specific properties
+### Text questions (`dataType='text'`)
 * `validationRegexp`: For text answers, a regular expression that can restrict/validate the allowed answers.
+### Numeric questions (`dataType='long'|'double'|'decimal'`)
 * `minValue`: For numeric answers, the minimum allowed value
 * `maxValue`: For numeric answers, the maximum allowed value
 * `unitOfMeasurement`: For numeric answers, the measurement unit used for the value (kg, cm, cGy...)
+### Date questions (`dataType='date'`)
 * `dateFormat`: For date answers, the format in which to display (and accept as input) the date. This is a [SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) compatible string.
+### Boolean questions (`dataType='boolean'`)
+* `yesLabel` a string containing the label to be displayed for the "true" option
+* `noLabel` a string containing the label to be displayed for the "false" option
+* `enableUnknown` a boolean enabling a third answer: "unknown"
+* `unknownLabel` If `enableUnknown` is true, a string containing the label to be displayed for the "unknown" option
+### Vocabulary questions (`dataType='vocabulary'`)
 * `sourceVocabulary`: For vocabulary answers, the source vocabulary (or category of vocabularies) in which to search. A simple label like "MONDO", or a value prefixed by "vocabulary:" such as "vocabulary:MONDO" identifies a specific vocabulary. A value prefixed by "category:" such as "category:diseases" identifies a vocabulary category.
 * `vocabularyFilter`: For vocabulary answers, an extra filter to apply to the query, which can be used, for example, to restrict results to a specific sub-branch, or a specific type of terms. If defined, this must be a valid solr query that can be placed in the [fq](https://lucene.apache.org/solr/guide/6_6/common-query-parameters.html#CommonQueryParameters-Thefq_FilterQuery_Parameter) field.
-* Answer options for the `list`  and `list+input` are given as objects of type `[lfs:AnswerOption]`.
+
+### Other notes:
+* Answer options for the `list`  and `list+input` questions are given as objects of type `[lfs:AnswerOption]`.
 
 Since not all properties are mandatory, customizing a question requires defining only the properties of interest. 
 

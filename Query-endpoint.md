@@ -5,7 +5,7 @@ You can form data queries at `/Query`, which requires **one of** the following f
 * `query`, when given a JCR-SQL2 query, returns all nodes returned by that query. The specifications can be found [here](https://docs.adobe.com/docs/en/spec/jcr/2.0/6_Query.html), but [this link](https://jackrabbit.apache.org/oak/docs/query/grammar-sql2.html) may be easier to read.
 * `lucene`, when given a lucene query, returns all nodes returned by that query. This query is restricted to only search through LFS-specific nodes.
 * `fulltext`, when given a chunk of text, returns all nodes containing the given text. More information about full-text queries can be found [here](https://jackrabbit.apache.org/oak/docs/query/query-engine.html#Full-Text_Queries).
-* `quick`, when given a chunk of text, returns all `[lfs:Form]`, `[lfs:Questionnaire]`, and `[lfs:Subject]` nodes whose _children_ contain the given text. For instance, `/query?quick=alive` will return all forms that contain an answer with the text "alive"
+* `quick`, when given a chunk of text, returns all [lfs:Form](lfs%3AForm-specifications), [lfs:Questionnaire](lfs%3AQuestionnaire-specifications), and [lfs:Subject](lfs%3ASubject-specifications) nodes whose _children_ contain the given text. For instance, `/query?quick=alive` will return all forms that contain an answer with the text "alive"
 
 It also takes the following **optional** parameters:
 * `doNotEscapeQuery` (default: false) whether or not SQL operators (e.g. `||`) should be escaped in `quick` and `fulltext` queries. A full list of escaped characters can be found [here](https://jackrabbit.apache.org/archive/wiki/JCR/EncodingAndEscaping_115513396.html), although please note that the escaping of single quotes `'` cannot be disabled.

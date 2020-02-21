@@ -23,3 +23,16 @@ To obtain concept annotations of a given medical text, issue a **GET** request t
 #### Example
 
 `GET /ncr/annotate/?text=The+patient+has+diabetes&model=HPO`
+
+## Finding Related Concepts
+
+To obtain a ranked list of top concept ontology classes from a selected ontology that best match a given term, issue a **GET** request to `/ncr/match/?` with the following parameters:
+
+- `text`: The input concept to find matches for.
+- `model`: The concept recognition model trained by the given ontology. The default installation provides:
+  - `HPO` - [Human Phenotype Ontology](https://hpo.jax.org/app/)
+  - `MONDO` - [Monarch Disease Ontology](https://www.ebi.ac.uk/ols/ontologies/mondo)
+
+#### Example
+
+`GET /ncr/match/?text=lung+cancer&model=HPO`

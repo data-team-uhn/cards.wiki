@@ -5,7 +5,7 @@
 * [General purpose](Resource-endpoint)
 * [Query](Query-endpoint)
 * [Filters](Filters-endpoint)
-* [Concept Recognition](Concept-Recognition)
+* [Concept Recognition](Concept-Recognition-endpoint)
 # Data types
 * [lfs:Answer](lfs%3AAnswer-specifications)
 * [lfs:AnswerSection](lfs%3AAnswerSection-specifications)

@@ -22,4 +22,4 @@ To obtain concept annotations of a given medical text, issue a **GET** request t
 
 #### Example
 
-`GET /ncr/annotate?text=The+patient+has+diabetes&model=HPO`
+`GET /ncr/annotate/?text=The+patient+has+diabetes&model=HPO`

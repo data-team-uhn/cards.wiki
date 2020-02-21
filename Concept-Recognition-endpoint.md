@@ -10,3 +10,16 @@ This feature is currently under Pull Request review as is not yet available on t
 ***
 
 Deploying LFS with *docker-compose* includes a [ccmbioinfo/NeuralCR](https://github.com/ccmbioinfo/NeuralCR) container. The API for the *NeuralCR* service is made available under `/ncr/` but only if the querying user has authenticated themselves with *LFS* as **admin**.
+
+## Annotating Text
+
+To obtain concept annotations of a given medical text, issue a **GET** request to `/ncr/annotate/?` with the following parameters:
+
+- `text`: The unstructured text to annotate.
+- `model`: The concept recognition model trained by the given ontology. The default installation provides:
+  - `HPO` - [Human Phenotype Ontology](https://hpo.jax.org/app/)
+  - `MONDO` - [Monarch Disease Ontology](https://www.ebi.ac.uk/ols/ontologies/mondo)
+
+#### Example
+
+`GET /ncr/annotate?text=The+patient+has+diabetes&model=HPO`

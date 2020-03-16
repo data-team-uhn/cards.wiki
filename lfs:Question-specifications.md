@@ -25,11 +25,11 @@ This is not an exhaustive list, as support for new display modes may also be add
 
 A further note on `minAnswers` and `maxAnswers`: they define how many answers that must be selected in order for a question to be considered "answered".
 * The default is (0, 0), no mimimum and no maximum, which means that any number of options can be selected -- optional checkboxes.
-* (0, 1) means that at most one option can be selected, making the question an optional list to chose from -- optional radio boxes.
+* (0, 1) means that at most one option can be selected, making the question an optional list to choose from -- optional radio boxes.
 * (1, 0) makes the question mandatory, at least one answer must be selected -- mandatory checkboxes.
 * (1, 1) makes the question mandatory, exactly one option must be selected -- mandatory radio boxes.
-* (N, 0), where N > 1, makes this a list of checkboxes, and at least N must be checked.
-* (N, M), where 1 < N <= M, makes this a list of checkboxes, and between N and M must be checked.
+* (N, 0), where N >= 1, makes this a list of checkboxes, and at least N must be checked.
+* (N, M), where 0 <= N <= M, makes this a list of checkboxes, and between N (inclusive) and M (inclusive) must be checked.
 
 ## Question-type specific properties
 ### Text questions (`dataType='text'`)

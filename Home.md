@@ -1,5 +1,5 @@
 # Quick overview
-[A link to a presentation about the LFS platform](https://docs.google.com/presentation/d/1pScV9EgYqG4XqyIWG6BhU1YErlqhy3EH_b4DjybbJjs/edit).
+[A link to a presentation about the CARDS platform](https://docs.google.com/presentation/d/1pScV9EgYqG4XqyIWG6BhU1YErlqhy3EH_b4DjybbJjs/edit).
 
 # API Endpoints
 * [General purpose](Resource-endpoint)
